@@ -1,0 +1,191 @@
+============================================================
+REMOVED SENTENCES LOG
+============================================================
+Total removed: 11
+
+--- Entry 1 ---
+
+REMOVED:
+  A stack follows the Last-In-First-Out principle.
+
+KEPT:
+  In a stack, the last element added is the first one removed.
+
+SEMANTIC SIMILARITY:  0.6574
+TF-IDF SCORE:         0.2851
+REDUNDANCY SCORE:     0.8173
+
+REASON:
+  Cross-Encoder score 0.8173 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 2 ---
+
+REMOVED:
+  In a stack, the most recently added element is removed first.
+
+KEPT:
+  In a stack, the last element added is the first one removed.
+
+SEMANTIC SIMILARITY:  0.8863
+TF-IDF SCORE:         0.8527
+REDUNDANCY SCORE:     0.9002
+
+REASON:
+  Cross-Encoder score 0.9002 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 3 ---
+
+REMOVED:
+  An array holds several values of one data type in consecutive memory locations.
+
+KEPT:
+  Arrays store multiple values of the same data type in a contiguous memory structure.
+
+SEMANTIC SIMILARITY:  0.9006
+TF-IDF SCORE:         0.3381
+REDUNDANCY SCORE:     0.8443
+
+REASON:
+  Cross-Encoder score 0.8443 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 4 ---
+
+REMOVED:
+  Arrays store multiple elements of the same data type.
+
+KEPT:
+  Arrays store multiple values of the same data type in a contiguous memory structure.
+
+SEMANTIC SIMILARITY:  0.9053
+TF-IDF SCORE:         0.6768
+REDUNDANCY SCORE:     0.8399
+
+REASON:
+  Cross-Encoder score 0.8399 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 5 ---
+
+REMOVED:
+  An array contains several values belonging to one data type.
+
+KEPT:
+  Arrays store multiple values of the same data type in a contiguous memory structure.
+
+SEMANTIC SIMILARITY:  0.7387
+TF-IDF SCORE:         0.2792
+REDUNDANCY SCORE:     0.7583
+
+REASON:
+  Cross-Encoder score 0.7583 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 6 ---
+
+REMOVED:
+  Java is an object-oriented programming language.
+
+KEPT:
+  Java follows the object-oriented programming paradigm.
+
+SEMANTIC SIMILARITY:  0.9155
+TF-IDF SCORE:         0.7177
+REDUNDANCY SCORE:     0.9311
+
+REASON:
+  Cross-Encoder score 0.9311 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 7 ---
+
+REMOVED:
+  Binary search works on sorted data.
+
+KEPT:
+  A binary search algorithm requires the data to be sorted.
+
+SEMANTIC SIMILARITY:  0.8716
+TF-IDF SCORE:         0.6494
+REDUNDANCY SCORE:     0.8639
+
+REASON:
+  Cross-Encoder score 0.8639 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 8 ---
+
+REMOVED:
+  Hashing provides fast access to stored values.
+
+KEPT:
+  Hashing allows values to be retrieved quickly from a data structure.
+
+SEMANTIC SIMILARITY:  0.9124
+TF-IDF SCORE:         0.2646
+REDUNDANCY SCORE:     0.9031
+
+REASON:
+  Cross-Encoder score 0.9031 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 9 ---
+
+REMOVED:
+  Recursion occurs when a function calls itself.
+
+KEPT:
+  A recursive function invokes itself during execution.
+
+SEMANTIC SIMILARITY:  0.8495
+TF-IDF SCORE:         0.1866
+REDUNDANCY SCORE:     0.8625
+
+REASON:
+  Cross-Encoder score 0.8625 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 10 ---
+
+REMOVED:
+  A linked list consists of connected nodes.
+
+KEPT:
+  A linked list is made up of nodes that are linked together.
+
+SEMANTIC SIMILARITY:  0.9206
+TF-IDF SCORE:         0.7059
+REDUNDANCY SCORE:     0.9808
+
+REASON:
+  Cross-Encoder score 0.9808 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------
+
+--- Entry 11 ---
+
+REMOVED:
+  Trees represent hierarchical relationships between elements.
+
+KEPT:
+  A tree structure organizes elements according to parent-child relationships.
+
+SEMANTIC SIMILARITY:  0.859
+TF-IDF SCORE:         0.2521
+REDUNDANCY SCORE:     0.6775
+
+REASON:
+  Cross-Encoder score 0.6775 >= calibrated threshold 0.6600. Confirmed semantic duplicate.
+
+------------------------------------------------------------

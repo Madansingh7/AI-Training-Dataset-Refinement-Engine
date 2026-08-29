@@ -1,0 +1,26 @@
+==================================================
+AI TRAINING DATASET REFINEMENT REPORT
+==================================================
+
+Original sentences:
+  45
+
+Exact duplicates removed:
+  3
+
+Semantically redundant sentences removed:
+  11
+
+Final sentences:
+  31
+
+Dataset reduction:
+  31.1%
+
+Estimated information retention (approximate):
+  68.9%
+
+NOTE: Information retention is an approximation based on
+sentence count. It does not guarantee all meaning is preserved.
+
+==================================================

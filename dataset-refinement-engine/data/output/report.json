@@ -1,0 +1,7 @@
+{
+    "original_sentences": 45,
+    "exact_duplicates_removed": 3,
+    "semantic_duplicates_removed": 11,
+    "final_sentences": 31,
+    "reduction_percentage": 31.11
+}
